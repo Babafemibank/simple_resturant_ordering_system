@@ -10,7 +10,7 @@ A simple and interactive **React-based restaurant ordering system** that allows 
 
 ## 👩‍🍳 Author
 
-**Zara**
+**Bankole Babafemi Usman**
 
 📫 **Connect with me:**
 
